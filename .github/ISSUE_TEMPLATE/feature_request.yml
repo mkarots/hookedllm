@@ -1,0 +1,70 @@
+name: Feature Request
+description: Suggest a new feature or enhancement
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature! Please describe your idea below.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: Describe the problem you're trying to solve or the use case for this feature
+      placeholder: I need to... / It would be helpful if... / I'm trying to achieve...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe your proposed solution or how you'd like this feature to work
+      placeholder: I would like hookedllm to support...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Have you considered any alternative solutions or workarounds?
+      placeholder: I tried X but it doesn't work because... / Another option could be...
+    validations:
+      required: false
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Example code or API
+      description: If applicable, show how you'd like to use this feature
+      render: python
+      placeholder: |
+        import hookedllm
+        
+        # Example usage of proposed feature
+        hookedllm.some_new_feature(...)
+    validations:
+      required: false
+
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Would you like to contribute?
+      description: Would you be willing to help implement this feature?
+      options:
+        - "Yes, I'd like to contribute"
+        - "Maybe, depending on complexity"
+        - "No, but I'd love to test it"
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Any other context, screenshots, or examples
+    validations:
+      required: false

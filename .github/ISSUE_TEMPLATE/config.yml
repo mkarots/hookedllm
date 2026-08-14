@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📚 Documentation
+    url: https://cepstrumlabs.github.io/hookedllm/
+    about: Check our comprehensive documentation
+  - name: 💬 Discussions
+    url: https://github.com/mkarots/hookedllm/discussions
+    about: Ask questions and discuss ideas with the community
+  - name: 🐛 Security Issue
+    url: https://github.com/mkarots/hookedllm/security/advisories/new
+    about: Report a security vulnerability (privately)
