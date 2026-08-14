@@ -1,0 +1,51 @@
+name: Question / Help
+description: Ask a question or get help using HookedLLM
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have a question? We're here to help!
+        
+        💡 **Tip**: Check the [documentation](https://cepstrumlabs.github.io/hookedllm/) and [examples](https://github.com/mkarots/hookedllm/tree/main/examples) first.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What would you like to know?
+      placeholder: How do I... / Can HookedLLM support... / What's the best way to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Provide any relevant context about what you're trying to achieve
+      placeholder: I'm building... / I want to... / My use case is...
+    validations:
+      required: false
+
+  - type: textarea
+    id: code
+    attributes:
+      label: Current code (if applicable)
+      description: Share what you've tried so far
+      render: python
+      placeholder: |
+        import hookedllm
+        
+        # What I've tried...
+    validations:
+      required: false
+
+  - type: textarea
+    id: research
+    attributes:
+      label: What have you tried?
+      description: Let us know if you've already searched the docs or examples
+      placeholder: I checked... / I tried looking at...
+    validations:
+      required: false

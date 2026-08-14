@@ -3,10 +3,17 @@
 **Async-first, scoped hook system for LLM observability with SOLID/DI architecture**
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![PyPI version](https://img.shields.io/pypi/v/hookedllm.svg)](https://pypi.org/project/hookedllm/)
+[![PyPI downloads](https://img.shields.io/pypi/dm/hookedllm.svg)](https://pypi.org/project/hookedllm/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+[![CI](https://github.com/mkarots/hookedllm/workflows/CI/badge.svg)](https://github.com/mkarots/hookedllm/actions)
 [![Documentation](https://img.shields.io/badge/docs-latest-blue)](https://cepstrumlabs.github.io/hookedllm/)
 
 HookedLLM provides transparent observability for LLM calls through a powerful hook system. Add evaluation, logging, metrics, and custom behaviors to your LLM applications without modifying core application logic.
+
+> 🎯 **Why HookedLLM?** Unlike heavy enterprise observability platforms, HookedLLM is lightweight (zero dependencies), developer-friendly, and designed for modern async Python applications. Perfect for startups, indie hackers, and teams who want powerful observability without the complexity.
 
 ## ✨ Key Features
 
@@ -444,6 +451,14 @@ MIT License - see [LICENSE](LICENSE) file for details.
 ## 🔒 Security
 
 Please see [SECURITY.md](SECURITY.md) for security policy and reporting vulnerabilities.
+
+## 📊 Comparison with Alternatives
+
+Wondering how HookedLLM compares to LangSmith, Weights & Biases, Phoenix, or OpenLLMetry? 
+
+Check out our detailed [comparison guide](COMPARISON.md) with feature tables, use cases, and migration guides.
+
+**TL;DR**: HookedLLM is the lightweight, developer-friendly choice for teams who want powerful observability without the complexity of enterprise platforms.
 
 ## 🙏 Acknowledgments
 
